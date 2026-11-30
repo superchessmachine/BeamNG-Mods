@@ -1,0 +1,147 @@
+# MAPS from the BeamNG forum: Tokyo Shuto Expressway, Yakuza-series Japanese cities, every Techeyy touge pass,
+# Initial D arcade ports, Nordschleife, Spa, Le Mans, Brands Hatch, NASCAR ovals, big free-roam maps, rally stages.
+# Many are ports from other games (Assetto Corsa, Yakuza, NFS, Forza).
+# 102 links download automatically (about 44 GB); 22 open in your browser. Lines starting with # are skipped - remove the # to include them.
+
+# ---- Japan / Expressway ----
+https://drive.google.com/file/d/19Xb7YFEYYRH1Bk8i-wO0kH4bUVVBijaK/view?usp=drive_link  # Tokyo's Shuto Expressway - Metropolitan Expressway | thread: https://www.beamng.com/threads/tokyos-shuto-expressway-metropolitan-expressway.61259/
+# OPTIONAL (older C1-loop-only map; the big Shuto map above already covers it): https://www.beamng.com/attachments/c1shuto-zip.907628/  # Tokyo's Shuto C1 Expressway - AI update | thread: https://www.beamng.com/threads/tokyos-shuto-c1-expressway-ai-update.85916/
+https://drive.google.com/file/d/1iOPQWV0kN81I4k0grzjWbzo7E2AVHRE4/view  # Kamurocho, Tokyo + ADDC (Yakuza/Judgment) (0.40) | thread: https://www.beamng.com/threads/kamurocho-tokyo-addc-yakuza-judgment-0-40.83067/
+https://drive.google.com/file/d/19lZP8zoENGHA75l6IyjcAXUChs4gNlM5/view?usp=sharing  # Kamurocho, Tokyo + ADDC (Yakuza/Judgment) (0.40) | thread: https://www.beamng.com/threads/kamurocho-tokyo-addc-yakuza-judgment-0-40.83067/
+https://drive.google.com/file/d/1YFBjRm6JeTAbLUG3-59R51jFA-_6t6sV/view  # Onomichi, Hiroshima (Yakuza 6) (0.40) | thread: https://www.beamng.com/threads/onomichi-hiroshima-yakuza-6-0-40.85669/
+https://drive.google.com/file/d/1_BZWhKQVgQApu52-HzPrVYfw4k_9qvI8/view  # Isezaki Ijincho, Yokohama, Japan (Yakuza Like A Dragon) (0.40) | thread: https://www.beamng.com/threads/isezaki-ijincho-yokohama-japan-yakuza-like-a-dragon-0-40.93719/
+https://drive.google.com/file/d/1oidtYNRQiF37mjynBQMwbzLkM7_CRJ8-/view?usp=sharing  # Downtown Ryukyu + Asagao Beach, Okinawa (Yakuza 3) (0.40) | thread: https://www.beamng.com/threads/downtown-ryukyu-asagao-beach-okinawa-yakuza-3-0-40.88557/
+https://drive.google.com/file/d/1uFhjVNBTxbvFQZirsEie0vdrAHUEYcJ7/view?usp=sharing  # Sotenbori, Osaka (Yakuza Like A Dragon) (0.40) | thread: https://www.beamng.com/threads/sotenbori-osaka-yakuza-like-a-dragon-0-40.102319/
+https://drive.google.com/file/d/1PC3GywQQj-xvAJm9FghpgRPGZb-nHPFk/view?usp=sharing  # Yakuza 5 Cities - Nagasugai (Fukuoka), Kineicho (Nagoya) & Tsukimino (Sapporo) | thread: https://www.beamng.com/threads/yakuza-5-cities-nagasugai-fukuoka-kineicho-nagoya-tsukimino-sapporo.104152/
+https://drive.google.com/file/d/1dQWRk5CdzKtzks3zF_Vpofgqqyuvhe12/view?usp=sharing  # Yakuza 5 Cities - Nagasugai (Fukuoka), Kineicho (Nagoya) & Tsukimino (Sapporo) | thread: https://www.beamng.com/threads/yakuza-5-cities-nagasugai-fukuoka-kineicho-nagoya-tsukimino-sapporo.104152/
+https://drive.google.com/file/d/1VW4L5_p4nqtYUtGTvZkm_4w-u6SHS0v2/view?usp=sharing  # Yakuza 5 Cities - Nagasugai (Fukuoka), Kineicho (Nagoya) & Tsukimino (Sapporo) | thread: https://www.beamng.com/threads/yakuza-5-cities-nagasugai-fukuoka-kineicho-nagoya-tsukimino-sapporo.104152/
+https://www.beamng.com/resources/mount-iwaki.33523/  # Mount Iwaki, Japan (451 MB, repo copy) | thread: https://www.beamng.com/threads/mount-iwaki-japan.102623/
+
+# ---- Touge ----
+https://drive.google.com/file/d/1rXUMbU0WaMJbe_70sND3W8anZTNo9vf8/view?usp=sharing  # Initial D The Arcade Map Ports Thread | thread: https://www.beamng.com/threads/initial-d-the-arcade-map-ports-thread.102268/
+https://drive.google.com/file/d/1PEn1oUgb8d_oX5cAN4oda8LBcgRS25t0/view?usp=sharing  # Initial D The Arcade Map Ports Thread | thread: https://www.beamng.com/threads/initial-d-the-arcade-map-ports-thread.102268/
+https://drive.google.com/file/d/1VWjDaopsfb-pIFROZmTm5kz2qmLNoEiD/view?usp=sharing  # Initial D The Arcade Map Ports Thread | thread: https://www.beamng.com/threads/initial-d-the-arcade-map-ports-thread.102268/
+https://drive.google.com/file/d/1LEZnQe9aw2h_wmOqHXpMKavDWqSxdfCQ/view?usp=sharing  # Initial D The Arcade Map Ports Thread | thread: https://www.beamng.com/threads/initial-d-the-arcade-map-ports-thread.102268/
+https://drive.google.com/file/d/12bVEdHnlfhvXvf2NsNTIVGzYMEZwzFv9/view?usp=sharing  # Initial D The Arcade Map Ports Thread | thread: https://www.beamng.com/threads/initial-d-the-arcade-map-ports-thread.102268/
+https://drive.google.com/file/d/1qB8BggmAigUryY_5bexAwxWcID0Revkw/view?usp=sharing  # Initial D The Arcade Map Ports Thread | thread: https://www.beamng.com/threads/initial-d-the-arcade-map-ports-thread.102268/
+https://drive.google.com/file/d/1_9hTk9sniodf0Ya8WspxvIxXUxPp4WQ0/view?usp=sharing  # Initial D The Arcade Map Ports Thread | thread: https://www.beamng.com/threads/initial-d-the-arcade-map-ports-thread.102268/
+https://drive.google.com/file/d/1jm4YE7ROON8y-4hMxOwKGEnsprrmqE6T/view?usp=sharing  # Initial D The Arcade Map Ports Thread | thread: https://www.beamng.com/threads/initial-d-the-arcade-map-ports-thread.102268/
+https://drive.google.com/file/d/16U-L3c5goAdZrt8Ou7mQgBgVkvGE8BSK/view?usp=sharing  # Initial D The Arcade Map Ports Thread | thread: https://www.beamng.com/threads/initial-d-the-arcade-map-ports-thread.102268/
+https://drive.google.com/file/d/1sbQo7PV-d1DswQ6uEk5C4VP_HbogxeOE/view?usp=sharing  # Initial D The Arcade Map Ports Thread | thread: https://www.beamng.com/threads/initial-d-the-arcade-map-ports-thread.102268/
+https://drive.google.com/file/d/1tljcPt0nkbdZNy_wqqE0vkuk1Qt6x04d/view?usp=sharing  # Initial D The Arcade Map Ports Thread | thread: https://www.beamng.com/threads/initial-d-the-arcade-map-ports-thread.102268/
+https://drive.google.com/file/d/1mvFpYril8LzJjm3pVfsXVZQ2fuDkNSP6/view?usp=sharing  # Initial D The Arcade Map Ports Thread | thread: https://www.beamng.com/threads/initial-d-the-arcade-map-ports-thread.102268/
+https://drive.google.com/file/d/10iKgyuJWMbhxtXTjQcSz5ad2q7TIOYAM/view?usp=sharing  # Initial D The Arcade Map Ports Thread | thread: https://www.beamng.com/threads/initial-d-the-arcade-map-ports-thread.102268/
+https://drive.google.com/file/d/1JlMc-3puBrUeG2QMEAi8TWJCylXTd4Ba/view?usp=sharing  # Initial D The Arcade Map Ports Thread | thread: https://www.beamng.com/threads/initial-d-the-arcade-map-ports-thread.102268/
+https://www.beamng.com/attachments/2k-turnpike-zip.1334362/  # Hakone Turnpike (Touge) v1.0 | thread: https://www.beamng.com/threads/hakone-turnpike-touge-v1-0.90923/
+https://www.beamng.com/attachments/2k-tsukuba-zip.1334366/  # Tsukuba Fruits Line + SNOW (Touge) v2.0 | thread: https://www.beamng.com/threads/tsukuba-fruits-line-snow-touge-v2-0.96613/
+https://www.beamng.com/attachments/2k-sadamine-zip.1334394/  # Sadamine Pass (Touge) v1.0 | thread: https://www.beamng.com/threads/sadamine-pass-touge-v1-0.94587/
+https://www.beamng.com/attachments/2k-irohazaka-zip.1334360/  # Irohazaka Slope (Touge) v1.2 | thread: https://www.beamng.com/threads/irohazaka-slope-touge-v1-2.90978/
+https://www.beamng.com/attachments/mtakina0_21fix-zip.759073/  # Mount Akina pass/touge [0.21 UPDATE FIX] | thread: https://www.beamng.com/threads/mount-akina-pass-touge-0-21-update-fix.54737/
+https://www.beamng.com/resources/stelvio-pass.24309/  # Stelvio Pass (955 MB, repo copy) | thread: https://www.beamng.com/threads/stelvio-pass.68047/
+https://www.beamng.com/threads/giau-pass.111303/  # Giau Pass  [click: mega]
+https://www.beamng.com/attachments/2k-yabitsu-zip.1334393/  # Yabitsu Pass (touge) | thread: https://www.beamng.com/threads/yabitsu-pass-touge-v1-0.105973/
+https://www.beamng.com/attachments/2k-tsuchisaka-zip.1334396/  # Tsuchisaka (touge) | thread: https://www.beamng.com/threads/tsuchisaka-touge-v1-0.105240/
+https://www.beamng.com/attachments/2k-akagi-zip.1334353/  # Mount Akagi (touge) | thread: https://www.beamng.com/threads/mount-akagi-touge-v1-0.102726/
+https://www.beamng.com/attachments/2k-ashinoko-zip.1334356/  # Ashinoko Skyline + Rain (touge) | thread: https://www.beamng.com/threads/ashinoko-skyline-rain-touge-v1-0.99762/
+https://www.beamng.com/attachments/2k-happogahara-zip.1334397/  # Happogahara 2023 (touge) | thread: https://www.beamng.com/threads/happogahara-2023-touge-v1-0.93346/
+https://www.beamng.com/attachments/2k-momiji-zip.1334354/  # Momiji Line (touge) | thread: https://www.beamng.com/threads/momiji-line-touge-v1-0.92523/
+https://www.beamng.com/attachments/2k-nagao-zip.1334395/  # Nagao Pass (touge) | thread: https://www.beamng.com/threads/nagao-pass-touge-v1-2.92103/
+https://www.beamng.com/attachments/2k-nanamagari-zip.1334364/  # Hakone Nanamagari + Rain (touge) | thread: https://www.beamng.com/threads/hakone-nanamagari-rain-touge-v1-0.91532/
+https://www.beamng.com/resources/fujigoko.3400/  # Fujigoko (touge) (132 MB, repo copy) | thread: https://www.beamng.com/threads/fujigoko.49308/
+https://www.beamng.com/attachments/transfagarasan-zip.1174090/  # Transfagarasan (touge) | thread: https://www.beamng.com/threads/transfagarasan-1-2.91270/
+https://www.beamng.com/attachments/fujimikaido-zip.1261054/  # Fujimi Kaido (touge) | thread: https://www.beamng.com/threads/fujimi-kaido-v0-1.106661/
+
+# ---- Race tracks ----
+https://www.beamng.com/attachments/ks_nord_v20260731-zip.1321368/  # Nürburgring (Nordschleife + GP-Strecke) [v0.39 update 2026-07-31] | thread: https://www.beamng.com/threads/n%C3%BCrburgring-nordschleife-gp-strecke-v0-39-update-2026-07-31.95307/
+https://www.beamng.com/attachments/ks_spa_v20230929-zip.1066554/  # Circuit de Spa-Francorchamps | thread: https://www.beamng.com/threads/circuit-de-spa-francorchamps.94460/
+https://www.beamng.com/attachments/lemans_2017-zip.801844/  # Circuit de la Sarthe (Lemans Track) | thread: https://www.beamng.com/threads/circuit-de-la-sarthe-lemans-track.73991/
+https://www.beamng.com/attachments/ks_brands_hatch-zip.1012318/  # Brands Hatch Circuit | thread: https://www.beamng.com/threads/brands-hatch-circuit.79106/
+# OLD (file from before 2021, may not load on 0.40 - check the thread): https://www.beamng.com/attachments/laguna_seca-zip.14258/  # Mazda Raceway Laguna Seca | thread: https://www.beamng.com/threads/mazda-raceway-laguna-seca.3524/
+https://drive.google.com/file/d/1hzpRYv_BwLOxrlLqWO0MNkS1E-_yxDkh/view?usp=sharing  # [BSC] Daytona International Speedway | thread: https://www.beamng.com/threads/bsc-daytona-international-speedway.100044/
+# OLD (file from before 2021, may not load on 0.40 - check the thread): https://www.beamng.com/attachments/indianapolis-zip.310340/  # Indianapolis Motor Raceway | thread: https://www.beamng.com/threads/indianapolis-motor-raceway.20501/
+https://www.beamng.com/attachments/nsr_talladega-zip.701931/  # Talladega SuperSpeedway - Nascar Thunder 2004 PC Port | thread: https://www.beamng.com/threads/talladega-superspeedway-nascar-thunder-2004-pc-port.71569/
+https://www.beamng.com/attachments/pitboxes_template-zip.701932/  # Talladega SuperSpeedway - Nascar Thunder 2004 PC Port | thread: https://www.beamng.com/threads/talladega-superspeedway-nascar-thunder-2004-pc-port.71569/
+https://www.beamng.com/attachments/pitboxes-zip.701934/  # Talladega SuperSpeedway - Nascar Thunder 2004 PC Port | thread: https://www.beamng.com/threads/talladega-superspeedway-nascar-thunder-2004-pc-port.71569/
+https://www.beamng.com/attachments/dover2022-zip.910566/  # NASCAR TRACKS (thatonekidd789) | thread: https://www.beamng.com/threads/nascar-tracks-thatonekidd789.86018/
+https://www.beamng.com/attachments/darlington2022-zip.910567/  # NASCAR TRACKS (thatonekidd789) | thread: https://www.beamng.com/threads/nascar-tracks-thatonekidd789.86018/
+https://www.beamng.com/attachments/mis-zip.913553/  # NASCAR TRACKS (thatonekidd789) | thread: https://www.beamng.com/threads/nascar-tracks-thatonekidd789.86018/
+https://www.beamng.com/attachments/npocono-zip.915400/  # NASCAR TRACKS (thatonekidd789) | thread: https://www.beamng.com/threads/nascar-tracks-thatonekidd789.86018/
+https://www.beamng.com/attachments/newhamshirev2-zip.916860/  # NASCAR TRACKS (thatonekidd789) | thread: https://www.beamng.com/threads/nascar-tracks-thatonekidd789.86018/
+https://www.beamng.com/attachments/vegasv2-zip.916862/  # NASCAR TRACKS (thatonekidd789) | thread: https://www.beamng.com/threads/nascar-tracks-thatonekidd789.86018/
+https://www.beamng.com/attachments/talladegav2-zip.918436/  # NASCAR TRACKS (thatonekidd789) | thread: https://www.beamng.com/threads/nascar-tracks-thatonekidd789.86018/
+https://www.beamng.com/attachments/circuitoftheamericas-zip.924410/  # NASCAR TRACKS (thatonekidd789) | thread: https://www.beamng.com/threads/nascar-tracks-thatonekidd789.86018/
+https://www.beamng.com/attachments/kansas-zip.929466/  # NASCAR TRACKS (thatonekidd789) | thread: https://www.beamng.com/threads/nascar-tracks-thatonekidd789.86018/
+https://www.beamng.com/attachments/daytona22-zip.945043/  # NASCAR TRACKS (thatonekidd789) | thread: https://www.beamng.com/threads/nascar-tracks-thatonekidd789.86018/
+https://www.beamng.com/attachments/rockingham-zip.931379/  # NASCAR Oval and Dirt Oval Tracks | thread: https://www.beamng.com/threads/nascar-oval-and-dirt-oval-tracks.86944/
+https://www.beamng.com/attachments/chicagoland-zip.931380/  # NASCAR Oval and Dirt Oval Tracks | thread: https://www.beamng.com/threads/nascar-oval-and-dirt-oval-tracks.86944/
+https://www.beamng.com/attachments/charlotte-zip.1013007/  # NASCAR Oval and Dirt Oval Tracks | thread: https://www.beamng.com/threads/nascar-oval-and-dirt-oval-tracks.86944/
+https://www.beamng.com/attachments/i70speedway-zip.1189360/  # NASCAR Oval and Dirt Oval Tracks | thread: https://www.beamng.com/threads/nascar-oval-and-dirt-oval-tracks.86944/
+https://www.beamng.com/attachments/lernervillespeedway-zip.1189361/  # NASCAR Oval and Dirt Oval Tracks | thread: https://www.beamng.com/threads/nascar-oval-and-dirt-oval-tracks.86944/
+https://www.beamng.com/attachments/milwaukeemile-zip.1189362/  # NASCAR Oval and Dirt Oval Tracks | thread: https://www.beamng.com/threads/nascar-oval-and-dirt-oval-tracks.86944/
+https://www.beamng.com/attachments/autoclub-zip.1189363/  # NASCAR Oval and Dirt Oval Tracks | thread: https://www.beamng.com/threads/nascar-oval-and-dirt-oval-tracks.86944/
+https://www.beamng.com/attachments/i34-zip.1189388/  # NASCAR Oval and Dirt Oval Tracks | thread: https://www.beamng.com/threads/nascar-oval-and-dirt-oval-tracks.86944/
+https://drive.google.com/file/d/1I39wPD7fPJWkWIAuLk4sclWldvBh7PKJ/view?usp=sharing  # Macau-Guia Grand Prix Circuit | thread: https://www.beamng.com/threads/macau-guia-grand-prix-circuit.106983/
+https://www.mediafire.com/file/j1g751rm6ml36xv/mountpanorama12htunim.zip/file  # Mount Panorama Circuit | thread: https://www.beamng.com/threads/mount-panorama-circuit.110244/
+https://www.beamng.com/attachments/cadwell1point2-zip.1298538/  # Cadwell Park v1.2 | thread: https://www.beamng.com/threads/cadwell-park-v1-2.109008/
+https://www.beamng.com/threads/oulton-park-circuit-free.105933/  # Oulton Park Circuit [FREE]  [click: forum page]
+https://www.beamng.com/attachments/barcelona-zip.915580/  # F1 Grand Prix circuit | thread: https://www.beamng.com/threads/f1-grand-prix-circuit.86209/
+https://www.beamng.com/attachments/jeddah-zip.915581/  # F1 Grand Prix circuit | thread: https://www.beamng.com/threads/f1-grand-prix-circuit.86209/
+https://www.beamng.com/attachments/canada2021-zip.915582/  # F1 Grand Prix circuit | thread: https://www.beamng.com/threads/f1-grand-prix-circuit.86209/
+https://www.beamng.com/attachments/monza-zip.915584/  # F1 Grand Prix circuit | thread: https://www.beamng.com/threads/f1-grand-prix-circuit.86209/
+https://www.beamng.com/attachments/miami-zip.915585/  # F1 Grand Prix circuit | thread: https://www.beamng.com/threads/f1-grand-prix-circuit.86209/
+https://www.beamng.com/attachments/melbourne22-zip.915586/  # F1 Grand Prix circuit | thread: https://www.beamng.com/threads/f1-grand-prix-circuit.86209/
+https://www.beamng.com/attachments/donington_park_2018_b1-zip.963979/  # Simitar's AC track conversions (adding new tracks almost daily) | thread: https://www.beamng.com/threads/simitars-ac-track-conversions-adding-new-tracks-almost-daily.89133/
+https://www.beamng.com/attachments/knutstorp_2017_b1-zip.963981/  # Simitar's AC track conversions (adding new tracks almost daily) | thread: https://www.beamng.com/threads/simitars-ac-track-conversions-adding-new-tracks-almost-daily.89133/
+https://www.beamng.com/attachments/kyalami_1967_b1-zip.963982/  # Simitar's AC track conversions (adding new tracks almost daily) | thread: https://www.beamng.com/threads/simitars-ac-track-conversions-adding-new-tracks-almost-daily.89133/
+https://www.beamng.com/attachments/watkins_glen_b9-zip.963983/  # Simitar's AC track conversions (adding new tracks almost daily) | thread: https://www.beamng.com/threads/simitars-ac-track-conversions-adding-new-tracks-almost-daily.89133/
+https://www.beamng.com/attachments/zandvoort2022_b1-zip.963984/  # Simitar's AC track conversions (adding new tracks almost daily) | thread: https://www.beamng.com/threads/simitars-ac-track-conversions-adding-new-tracks-almost-daily.89133/
+https://www.beamng.com/threads/assetto-corsa-ported-tracks-taking-requests.112685/  # Assetto Corsa ported tracks (taking requests)  [click: forum page]
+# OLD (file from before 2021, may not load on 0.40 - check the thread): https://www.beamng.com/attachments/dunsfold_aerodrome-zip.58986/  # Dunsfold Aerodrome (Top Gear Test Track) | thread: https://www.beamng.com/threads/dunsfold-aerodrome-top-gear-test-track.13159/
+https://www.beamng.com/attachments/w7_highlands-zip.1355686/  # Highlands - Assetto Corsa Port | thread: https://www.beamng.com/threads/highlands-assetto-corsa-port.112654/
+https://www.beamng.com/threads/1967-n%C3%BCrburgring-ac-port.111292/  # 1967 Nürburgring [AC PORT]  [click: forum page]
+
+# ---- Big free-roam / cities ----
+https://www.beamng.com/threads/a-new-city-map-los-injurus.57055/  # A new *CITY* map - LOS INJURUS  [click: patreon]
+https://www.beamng.com/resources/roane-county-tennessee-usa.1586/  # The Tennessee USA Roane County 0.71 Beta (1179 MB, repo copy) | thread: https://www.beamng.com/threads/the-tennessee-usa-roane-county-0-71-beta-discussion-suggestion-feedback-thread.26737/
+https://www.beamng.com/threads/east-coast-reworked-update-released.85203/  # East Coast Reworked  [click: its Google Drive link is dead (404) - get it from the thread]
+https://drive.google.com/file/d/1ocqr1HM1YF4HG2aChJNS8tKYVXkZZMSk/view?usp=sharing  # Poland | WIP | (v.3.5) (0.40) | thread: https://www.beamng.com/threads/poland-wip-v-3-5-0-40.99896/
+https://www.mediafire.com/file/wbyxvlhr2b5z5s8/themanhacc_pl_map_beta1.zip/file  # Rural Poland | thread: https://www.beamng.com/threads/rural-poland.110117/
+# OLD (file from before 2021, may not load on 0.40 - check the thread): https://www.beamng.com/attachments/garfieldheights-zip.481626/  # Garfield Heights | thread: https://www.beamng.com/threads/garfield-heights.16892/
+https://www.beamng.com/threads/canyon-of-speed-2-0.11643/  # Canyon of speed 2.0  [click: forum page]
+https://www.beamng.com/threads/desert-highway.6768/  # Desert Highway  [click: forum page]
+# OLD (file from before 2021, may not load on 0.40 - check the thread): https://www.beamng.com/attachments/matrix_freeway-2016_10_23-zip.192296/  # Matrix Freeway | thread: https://www.beamng.com/threads/matrix-freeway.12567/
+https://drive.google.com/file/d/104jHK5weDM5O5r1SIqLRkwLULPYFw97t/view?usp=share_link  # The Long Desert Road (Updated 2023) | thread: https://www.beamng.com/threads/the-long-desert-road-updated-2023.44548/
+https://www.beamng.com/resources/altitude.251/  # ALTITUDE (434 MB, repo copy) | thread: https://www.beamng.com/threads/altitude.15927/
+https://www.beamng.com/threads/atlanto.61982/  # Atlanto  [click: forum page]
+https://www.beamng.com/resources/lands-of-sands.34867/  # Land of Sands (270,000+ sq km map) (258 MB, repo copy) | thread: https://www.beamng.com/threads/land-of-sands-270-000-sq-km-map.92208/
+https://www.beamng.com/threads/desert-expanse-release-v1-0-0-36-compatible.86368/  # Desert Expanse | Release V1.0 | 0.36 Compatible  [click: patreon]
+https://www.beamng.com/threads/journey-the-long-road-public-release.90670/  # Journey: The Long Road - (PUBLIC RELEASE!)  [click: patreon]
+https://www.beamng.com/threads/caney-ridge-usa.90291/  # Caney Ridge, USA  [click: patreon]
+https://drive.google.com/file/d/1oixv73Nd6P7zfQiDvcSCysYfv-m1dEvy/view?usp=sharing  # High Force, UK | thread: https://www.beamng.com/threads/high-force-uk.89611/
+https://www.beamng.com/threads/italy-rework-night-support-trains-traffic-lights.93855/  # Italy Rework (Night Support, Trains, Traffic Lights...)  [click: sharemods]
+https://drive.google.com/file/d/1sVzUxMZINnR7gIASlCN3V_yTWH58EgRa/view?usp=sharing  # [0.40] Perryngton, UK v1.4 | thread: https://www.beamng.com/threads/0-40-perryngton-uk-v1-4.107929/
+https://www.beamng.com/resources/caldera-bay.38926/  # Caldera Bay V1.14 (1084 MB, repo copy) | thread: https://www.beamng.com/threads/caldera-bay-v1-14-public-release.94510/
+https://www.beamng.com/threads/tail-of-the-dragon-deals-gap.39818/  # Tail of the Dragon / Deal's Gap  [click: forum page]
+https://www.beamng.com/threads/tornado-alley-public-release-v1-02.104476/  # Tornado Alley | Public Release V1.02  [click: patreon]
+https://www.beamng.com/threads/earthng-drive-anywhere-in-the-real-world-procedurally-generated-maps.112009/  # EarthNG - Drive Anywhere in the Real World | Procedurally Generated Maps  [click: patreon]
+https://drive.google.com/file/d/1va5xFuZzfBPn-WYpRNmJnqxDNuEoLGwJ/view?usp=sharing  # Europia - a european coastline map | thread: https://www.beamng.com/threads/europia-a-european-coastline-map.103760/
+https://www.beamng.com/threads/moab-utah.90165/  # Moab, Utah  [click: forum page]
+https://www.beamng.com/threads/the-netherlands-countryside-map.100320/  # The Netherlands Countryside Map  [click: forum page]
+https://www.beamng.com/threads/heaton-park-uk-v0-1-3.87213/  # Heaton Park, UK v0.1.3  [click: discord]
+https://www.beamng.com/attachments/dz_alivieska_remake-zip.1193841/  # Alivieska (MSC Map port) - Remake | thread: https://www.beamng.com/threads/alivieska-msc-map-port-remake.99382/
+https://www.beamng.com/threads/pripyat-1991-chernobyl-map.91336/  # Pripyat 1991 Chernobyl Map  [click: forum page]
+https://drive.google.com/file/d/1MDJ59yhvTHkrR0vSRuKfrc3gC9lLW0BA/view?usp=sharing  # Need For Speed: Most Wanted (Rockport with Rosewood) -2005- | thread: https://www.beamng.com/threads/need-for-speed-most-wanted-rockport-with-rosewood-2005.80038/
+https://www.beamng.com/attachments/parisbyazuur-zip.1003889/  # Downtown Paris, France (GRID 2 -> AC -> BeamNG Conversion) | thread: https://www.beamng.com/threads/downtown-paris-france-grid-2-ac-beamng-conversion.91185/
+https://drive.google.com/file/d/18stxQWD-3Dg44YT7QeXPXwuL4Ehi3Gd2/view?usp=sharing  # Forza Horizon 2 Map Port | thread: https://www.beamng.com/threads/forza-horizon-2-map-port.112375/
+https://www.beamng.com/resources/flood.23313/  # Flood (33 MB, repo copy) | thread: https://www.beamng.com/threads/flood.87202/
+
+# ---- Rally ----
+# OLD (file from before 2021, may not load on 0.40 - check the thread): https://www.beamng.com/attachments/groundmodel-zip.62586/  # Rally Forest | thread: https://www.beamng.com/threads/rally-forest-now-with-winter-version.13647/
+# OLD (file from before 2021, may not load on 0.40 - check the thread): https://www.beamng.com/attachments/rally_forest-zip.61832/  # Rally Forest | thread: https://www.beamng.com/threads/rally-forest-now-with-winter-version.13647/
+# OLD (file from before 2021, may not load on 0.40 - check the thread): https://www.beamng.com/attachments/rally_forest_snow_standalone-zip.62471/  # Rally Forest | thread: https://www.beamng.com/threads/rally-forest-now-with-winter-version.13647/
+https://www.beamng.com/threads/rally-s%C3%B8rland-lidar-11-stages.91100/  # Rally Sørland (LiDAR) 11 Stages  [click: gdrive folder]
+https://www.beamng.com/attachments/lochard-zip.1168664/  # Loch Ard Rally v1.0 | thread: https://www.beamng.com/threads/loch-ard-rally-v1-0.100568/
+https://www.beamng.com/threads/the-mediterranean-special-stages-rally.96096/  # The Mediterranean Special Stages (Rally)  [click: forum page]
+https://www.beamng.com/attachments/rc2k_beamngmod_pack2-zip.1356204/  # Rally Championship 2000 Levels (400mi of rally) | thread: https://www.beamng.com/threads/rally-championship-2000-levels-400mi-of-rally.112657/
+https://www.beamng.com/attachments/rc2k_beamngmod_pack1-zip.1356205/  # Rally Championship 2000 Levels (400mi of rally) | thread: https://www.beamng.com/threads/rally-championship-2000-levels-400mi-of-rally.112657/
+https://www.beamng.com/attachments/rc2k_beamngmod_ambient-zip.1356206/  # Rally Championship 2000 Levels (400mi of rally) | thread: https://www.beamng.com/threads/rally-championship-2000-levels-400mi-of-rally.112657/

@@ -1,0 +1,429 @@
+# REAL cars from the BeamNG forum (source: the community "IRL cars mod list for v0.40", Nov 17 2026 update).
+# Removed / unplayable / paywalled / needs-repacking entries were left out.
+# 207 links download automatically (about 27 GB); 62 open in your browser (Ko-fi, Gumroad, Patreon, Mega, Discord or a forum page).
+
+# ---- Helper packs some of these cars need (tire pack for the R34, etc.) ----
+https://www.beamng.com/resources/ck-tire-pack.36096/  # Ck Tire Pack (177 MB)
+https://www.beamng.com/resources/arcanox-core.6060/  # Arcanox Core (1 MB)
+https://www.beamng.com/resources/arkfz-hybrid-core.30971/  # Arkfz Hybrid Core (5 MB)
+https://www.beamng.com/resources/modular-v8-4-6l-ford-engine-and-transmissions.24885/  # Modular V8 4.6L Ford  Engine And Transmissions (27 MB)
+
+# ---- Afeela ----
+https://www.beamng.com/attachments/afeela_v102_hf-zip.1279139/  # Afeela 1 | thread: https://www.beamng.com/threads/free-afeela-1.106307/
+
+# ---- Alfa Romeo ----
+https://www.beamng.com/attachments/alfa_romeo_arna_op_final-zip.821267/  # Alfa-Romeo Arna L | thread: https://www.beamng.com/threads/final-update-alfa-romeo-arna-l.79936/
+
+# ---- Audi ----
+https://www.beamng.com/threads/paid-audi-a-s-rs7-4ga-c7-c7-5-sporback-v1-0-beta-release.107542/  # Audi A/ S/ RS7 [4GA C7 (+C7.5)] Sportback  [click: patreon]
+https://www.beamng.com/attachments/audi_a6_andronisk_v12-zip.1100120/  # Audi A6 (C8) | thread: https://www.beamng.com/threads/audi-a6-c8-v1-2-update-27-01-2024.96244/
+https://www.beamng.com/attachments/mestari_q8_v3-zip.1193257/  # Audi Q8 (SQ8, RSQ8) | thread: https://www.beamng.com/threads/audi-q8-pack-sq8-rsq8-v3.101823/
+https://www.beamng.com/attachments/audi_a8_v11_release_phaien-zip.1106509/  # 2022 Audi A8L (D5) | thread: https://www.beamng.com/threads/v1-1-2022-audi-a8l-d5-facelift.96019/
+https://www.beamng.com/attachments/raiiiu_audir8_v35_x039hotfix-zip.1330004/  # 2016 - 2024 Audi R8 | thread: https://www.beamng.com/threads/2016-2024-audi-r8.104086/#post-1835412
+
+# ---- Aurus ----
+https://www.beamng.com/threads/aurus-komendant.108712/  # Aurus Komendant  [click: patreon]
+
+# ---- Bentley ----
+https://drive.google.com/file/d/153rxMLTCoROJWdNI2gwuI1vkfQwVLNMr/view?usp=sharing  # 2018 Bentley Bentayga | thread: https://www.beamng.com/threads/2018-bentley-bentayga.95510/
+
+# ---- BMW ----
+https://www.beamng.com/attachments/bmwmediaplayer-zip.1343150/  # BMW M5 G90/G99 | thread: https://www.beamng.com/threads/bmw-m5-g90-g99-v1-1-3.111943/#post-1973838
+https://www.beamng.com/attachments/bmwm5g90116-zip.1351029/  # BMW M5 G90/G99 | thread: https://www.beamng.com/threads/bmw-m5-g90-g99-v1-1-3.111943/#post-1973838
+https://drive.google.com/file/d/1NpDhV-MyA51zNpElgZQ5x_G6EJJxzhFS/view?usp=sharing  # BMW X3 (F97) | thread: https://www.beamng.com/threads/bmw-x3-f97-v1-4.110790/
+https://www.beamng.com/attachments/matissator_e30-zip.1347485/  # BMW E30 Sedan + Touring | thread: https://www.beamng.com/threads/bmw-e30-sedan-touring-with-m3-coupe-and-cab-in-work-v10-dlc-update-16-12-2024.101779/
+https://drive.google.com/file/d/1gDi8BnzJj4nJeNzEDaJH9CW6eh1lN2IB/view?usp=sharing  # BMW E36 | thread: https://www.beamng.com/threads/bmw-e36-revamp-1-7-2.84153/
+https://www.beamng.com/attachments/matissator_e34-zip.1348929/  # BMW E34 Sedan and Touring | thread: https://www.beamng.com/threads/bmw-e34-sedan-and-touring-released-v12-dlc.97790/
+https://www.beamng.com/attachments/bmw_5-series_f10_stef_pedro-zip.1052119/  # BMW 5-Series F10 | thread: https://www.beamng.com/threads/bmw-5-series-f10-lci-all-engines-incl-m5.93692/
+https://www.beamng.com/attachments/bmw_5-series_e60_stef_pedro-zip.1048247/  # BMW 5-Series E60 | thread: https://www.beamng.com/threads/bmw-5-series-e60-all-engines-incl-m5.93485/
+https://www.beamng.com/attachments/raiiiu_e30_revamp-zip.845651/  # BMW E30 M3 | thread: https://www.beamng.com/threads/bmw-e30-m3-v1-0.10889/page-12
+https://www.beamng.com/threads/bmw-3-series-e92-hotfix.85847/page-20  # BMW 3-Series (E92)  [click: forum page]
+
+# ---- BelAZ ----
+https://www.beamng.com/attachments/belaz-zip.789416/  # BELAZ | thread: https://www.beamng.com/threads/belaz-re-uploaded-v2.78316/
+
+# ---- Bugatti ----
+https://www.beamng.com/threads/16-22-bugatti-chiron.111481/#post-1963101  # '16 - '22 Bugatti Chiron  [click: ko-fi]
+https://www.beamng.com/threads/pbr-update-bugatti-veyron-super-sport-2012.79868/page-11  # Bugatti Veyron Super Sport 2012  [click: forum page]
+
+# ---- Buick ----
+https://www.beamng.com/attachments/gnx_fillman86-zip.1036058/  # 1987 Buick GNX | thread: https://www.beamng.com/threads/1987-buick-gnx.92863/
+https://www.beamng.com/attachments/buick-by-adam-crydev-zip.68532/  # Buick Roadmaster | thread: https://www.beamng.com/threads/buick-roadmaster-vers-1-1.14796/
+
+# ---- Cadillac ----
+https://www.beamng.com/attachments/mkdeville-zip.1331630/  # 1974-1976 Cadillac Full-Size Series | thread: https://www.beamng.com/threads/1974-1976-cadillac-full-size-series.108932/
+https://www.beamng.com/attachments/doublebeaconlightbarkemro-zip.1217185/  # Cadillac Eldorado | thread: https://www.beamng.com/threads/1959-satellite-lockheed-cadillac-eldorado.98622/
+https://www.beamng.com/attachments/1959cadillaceldorado-zip.1219290/  # Cadillac Eldorado | thread: https://www.beamng.com/threads/1959-satellite-lockheed-cadillac-eldorado.98622/
+https://drive.google.com/file/d/1fVbJAJ_ODi6_xVmy1zFdCpyh-wItz1V8/view  # 2001-06 Cadillac Escalade | thread: https://www.beamng.com/threads/2001-06-cadillac-escalade.91397/
+https://www.beamng.com/attachments/fleetwood1978_v065-zip.1355796/  # Cadillac Fleetwood Series | thread: https://www.beamng.com/threads/1978-cadillac-fleetwood-series.103322/
+https://www.beamng.com/threads/2008-2015-cadillac-cts.90500/  # 2008-2015 Cadillac CTS  [click: ko-fi]
+https://www.beamng.com/attachments/cadillacdts-zip.292347/  # Cadillac DTS | thread: https://www.beamng.com/threads/pre-alpha-cadillac-dts-remake-help-needed.35449/
+
+# ---- CAT ----
+https://www.beamng.com/attachments/bkl-steam-roller-zip.1266186/  # BKL Steam Roller | thread: https://www.beamng.com/threads/bkl-steam-roller-fixed.107137/
+
+# ---- Changan ----
+https://www.beamng.com/attachments/changan_cs55_plus_by_anwildsti-zip.1318730/  # 2024 Changan CS55 Plus | thread: https://www.beamng.com/threads/2024-changan-cs55-plus.110454/#post-1946525
+
+# ---- Chevrolet ----
+https://www.beamng.com/attachments/chevy59-zip.1326511/  # 1959 Chevrolet B-Body Cars | thread: https://www.beamng.com/threads/1959-chevrolet-b-body-cars.109142/
+https://www.beamng.com/attachments/impala58-zip.1291552/  # 1958 Chevrolet Impala | thread: https://www.beamng.com/threads/1958-chevrolet-impala.109083/#post-1917469
+https://drive.google.com/file/d/1x1L36MuXT0ixAm3dJr0PjOjXWi_cJoK4/view?usp=sharing  # 2010-2015 Chevrolet Camaro | RS, SS, 1LE, Z28, ZL1 | Fifth Generation | thread: https://www.beamng.com/threads/2010-2015-chevrolet-camaro-rs-ss-1le-z28-zl1-fifth-generation-released-6-02-2024.85344/
+https://www.beamng.com/threads/1991-1996-chevrolet-caprice-reworked.92047/  # 1991-1996 Chevrolet Caprice  [click: mega]
+https://www.beamng.com/threads/1970-monte-carlo-1-21-25.102468/  # 1970 monte carlo  [click: forum page]
+https://www.beamng.com/threads/2015-2020-chevrolet-tahoe-gmtk2xx.95065/  # 2015-2020 Chevrolet Tahoe (GMTK2XX)  [click: gumroad]
+https://www.beamng.com/threads/82-92-camaro-third-generation-update-3.92138/page-23#post-1918301  # '82-92 Camaro (third generation)  [click: forum page]
+
+# ---- Citroën ----
+https://www.beamng.com/threads/citroen-xsara-picasso.109184/page-5  # Citroen Xsara Picasso  [click: forum page]
+https://www.beamng.com/attachments/c15_baixxo_v0-4-1-zip.1277114/  # Citroën Visa C15 | thread: https://www.beamng.com/threads/citro%C3%ABn-visa-c15-automation-base-jbeam.107954/
+
+# ---- Dacia, as well as Renault ----
+https://www.beamng.com/threads/2012-2025-dacia-renault-m0-platform-release.101383/  # 2012-2025 Dacia/Renault M0 Platform  [click: ko-fi]
+
+# ---- Daewoo ----
+https://www.beamng.com/attachments/1998daewoomatiz-zip.963893/  # 1998-2000 Daewoo Matiz | thread: https://www.beamng.com/threads/1998-2000-daewoo-matiz.81837/
+
+# ---- Dallara ----
+https://www.beamng.com/attachments/dallaraf312-zip.1352432/  # Dallara F312 | thread: https://www.beamng.com/threads/dallara-f312-max-verstappen.112503/
+
+# ---- Datsun ----
+https://www.beamng.com/attachments/datsun-remastered-0-2-zip.111032/  # 1981 Datsun 720 King Cab | thread: https://www.beamng.com/threads/datsun-remastered.21858/
+https://www.beamng.com/attachments/datsun-remastered-0-3-zip.112514/  # 1981 Datsun 720 King Cab | thread: https://www.beamng.com/threads/datsun-remastered.21858/
+
+# ---- DeLorean ----
+https://www.beamng.com/attachments/dmc_lucasbe-zip.866756/  # DeLorean DMC-12 ('81-'83) | thread: https://www.beamng.com/threads/delorean-dmc-12-81-83.75101/
+
+# ---- Dodge ----
+https://www.beamng.com/threads/dodge-viper-fixed-by-mgamer.111810/#post-1970184  # DODGE VIPER  [click: gdrive folder]
+https://www.beamng.com/attachments/1974dodgemonaco111-zip.1276121/  # DODGE MONACO 74 | thread: https://beamng.com/threads/dodge-monaco-74.107947/
+https://drive.google.com/file/d/1pQIEgPn5pUEH3nOxXNXku1_RwTwY93yB/view?usp=sharing  # '71 - '74 Dodge Charger | thread: https://www.beamng.com/threads/71-74-dodge-charger.98877/
+https://www.beamng.com/attachments/hellcatreworkedv2-zip.990333/  # 2015-2023 Dodge Challenger SRT Hellcat | thread: https://www.beamng.com/threads/2015-2023-dodge-challenger-srt-hellcat-realistic-tweak-v2-released.90525/
+https://www.beamng.com/attachments/chargerconcept_stirlingslr-zip.1176026/  # 1999 Dodge Charger R/T Concept | thread: https://www.beamng.com/threads/1999-dodge-charger-r-t-concept.99470/
+https://www.beamng.com/attachments/durangowip10-zip.1101187/  # 2010-2024 Dodge Durango | thread: https://www.beamng.com/threads/2010-2024-dodge-durango.95599/
+https://www.beamng.com/attachments/stp_srtdurango-zip.899568/  # 2018 Dodge Durango SRT | thread: https://www.beamng.com/threads/2018-dodge-durango-srt.82375/
+https://www.beamng.com/attachments/blockermagnum13-zip.1079714/  # Dodge Magnum | thread: https://www.beamng.com/threads/dodge-magnum-v1-3released.89170/
+https://www.beamng.com/attachments/bullit_daytona-zip.780052/  # Daytona Charger | thread: https://www.beamng.com/threads/daytona-charger.77632/
+https://www.beamng.com/attachments/matcharger-zip.1353654/  # Dodge Charger 66/67/68/69/70 with Daytona | thread: https://www.beamng.com/threads/dodge-charger-66-67-68-69-70-with-daytona-update-07-10-2025-madmax-themed-dlc.87676/
+https://www.beamng.com/attachments/bullit_charger15-zip.1040088/  # Dodge Charger 68/69/70 | thread: https://www.beamng.com/threads/dodge-charger-68-69-70.30196/page-66#post-1610021
+https://www.beamng.com/attachments/coronet_fixes-zip.864261/  # 68-71 Dodge Coronet | thread: https://www.beamng.com/threads/update-for-the-68-71-dodge-coronet-v1-2.74832/page-9
+
+# ---- Fiat ----
+https://www.beamng.com/attachments/makuszek-zip.1322564/  # 1995 Fiat Punto | thread: https://www.beamng.com/threads/low-effort-joke-mod-1995-fiat-rjska-mobilka-punto.110797/
+https://drive.google.com/file/d/1Z2e4qAZ4pJ08VbNjY5Of8MLyGRk503cL/view?usp=sharing  # Fiat 126 | thread: https://www.beamng.com/threads/maluch-remastered-1-6.78961/
+https://www.beamng.com/threads/free-rocket-multipla-1998-mod.103680/  # Rocket Multipla 1998  [click: ko-fi]
+
+# ---- Fleetwood ----
+https://www.beamng.com/threads/fleetwood-bounder-1987-breaking-bad-rv.92166/page-9  # Fleetwood Bounder 1987  [click: forum page]
+
+# ---- Ford ----
+https://www.beamng.com/threads/ford-rs200.112880/#post-1985753  # Ford RS200  [click: gumroad]
+https://www.beamng.com/attachments/fusion17_2017_v14-zip.1353416/  # 2017 Ford Fusion | thread: https://www.beamng.com/threads/2017-ford-fusion-%E2%80%94-version-1-1-gasoline-hybrid-energi.112159/#post-1976239
+https://www.beamng.com/attachments/2005-2009s197mustang-zip.1320825/  # 2005 - 2009 Mustang GT | thread: https://www.beamng.com/threads/2005-2009-mustang-gt.110543/#post-1951369
+https://www.beamng.com/attachments/pinto-zip.1262953/  # Ford Pinto | thread: https://www.beamng.com/threads/ford-pinto.106927/
+https://www.beamng.com/threads/1992-1996-ford-bronco.102393/  # 1992-1996 Ford Bronco  [click: gumroad]
+https://www.beamng.com/attachments/fordcrownvictoria-zip.1256771/  # 98-11 Ford Crown Victoria | thread: https://www.beamng.com/threads/98-11-ford-crown-victoria-v2-9-7-17-09-2025.84582/
+https://www.beamng.com/attachments/stpmustang-zip.822522/  # 1967 Ford Mustang Fastback | thread: https://www.beamng.com/threads/1967-ford-mustang-fastback.80675/
+https://www.beamng.com/attachments/tokyomustang-zip.889559/  # RB26 Drift Mustang 67 | thread: https://www.beamng.com/threads/rb26-drift-mustang-67-v1-1.84887/
+https://www.beamng.com/attachments/1968_mustang_shelby_gt500kr-zip.827833/  # 1968 Ford Mustang Shelby GT500KR | thread: https://www.beamng.com/threads/1968-ford-mustang-shelby-gt500kr-update-08-07-2021.79303/
+https://www.beamng.com/attachments/sn95-zip.893845/  # Ford Mustang (SN95) | thread: https://www.beamng.com/threads/ford-mustang-sn95-hotfix-read-note.81643/
+https://www.beamng.com/threads/2014-2023-ford-s-max-v1-2-free.101236/  # 2014-2023 Ford S-MAX  [click: ko-fi]
+https://www.beamng.com/attachments/fordcrownvic-zip.160771/  # 1999 Ford Crown Victoria | thread: https://www.beamng.com/threads/1999-ford-crown-victoria.6557/
+https://www.beamng.com/attachments/fordltd1-1-zip.142212/  # 1975 Ford LTD Redux | thread: https://www.beamng.com/threads/revamped-1975-ford-ltd-redux.26142/
+https://www.beamng.com/threads/2016-2018-ford-focus-rs.104437/page-2  # 2016 - 2018 Ford Focus RS  [click: forum page]
+https://www.beamng.com/attachments/raiiiu_e30_revamp-zip.845651/  # Ford Sierra Cosworth RS500 | thread: https://www.beamng.com/threads/bmw-e30-m3-v1-0.10889/page-12
+https://www.beamng.com/threads/capri-turbo-group-5-race-car.21092/page-2  # 1981 Ford Capri Zakspeed Group 5  [click: forum page]
+https://www.beamng.com/threads/ford-mustang-s550-2015-present.54863/page-43  # Ford Mustang S550 (2015-present)  [click: forum page]
+https://www.beamng.com/threads/ford-raptor-f150-2015.72066/page-8  # FORD RAPTOR F150 2015  [click: forum page]
+https://beamng.com/threads/1973-ford-falcon-xb-gt-hardtop.57729/page-11#post-1554530  # 1973 Ford Falcon XB GT Hardtop  [click: forum page]
+
+# ---- Freightliner ----
+https://www.beamng.com/attachments/fs65patch-zip.1099554/  # Freightliner FS-65 | thread: https://www.beamng.com/threads/freightliner-fs-65-on-hold-indefinitely.69915/page-18
+https://www.beamng.com/attachments/cb40patch-zip.1099555/  # Freightliner FS-65 | thread: https://www.beamng.com/threads/freightliner-fs-65-on-hold-indefinitely.69915/page-18
+
+# ---- GAC ----
+https://www.beamng.com/attachments/iny_base-zip.1334886/  # GAC AION Y | thread: https://www.beamng.com/threads/chinese-ev-gac-aion-y-public-version.111605/#post-1965594
+https://www.beamng.com/attachments/chnlicenseplates-zip.1334887/  # GAC AION Y | thread: https://www.beamng.com/threads/chinese-ev-gac-aion-y-public-version.111605/#post-1965594
+https://www.beamng.com/threads/chinese-ev-gac-aion-s-download-links-in-page-2.99810/page-2  # GAC AION S  [click: forum page]
+
+# ---- Genesis ----
+https://www.beamng.com/attachments/raiiiu_genesisg90_release-zip.986929/  # 2020 Genesis G90 | thread: https://www.beamng.com/threads/2020-genesis-g90.90384/
+
+# ---- Gordon Murray ----
+https://www.beamng.com/attachments/gma_t50frix-zip.1285776/  # Gordon Murray T.50 | thread: https://www.beamng.com/threads/gordon-murray-t-50.108784/
+
+# ---- Gumpert ----
+https://www.beamng.com/threads/2012-gumpert-apollo.91920/  # 2012 Gumpert Apollo  [click: ko-fi]
+
+# ---- Haval ----
+https://www.beamng.com/threads/haval-f7.106669/  # Haval F7  [click: modsfire]
+
+# ---- Hino ----
+https://www.beamng.com/attachments/beef_hino_ranger-zip.1297708/  # Hino Ranger 500 Series | thread: https://www.beamng.com/threads/free-hino-ranger-500-series.109454/
+
+# ---- Holden ----
+https://drive.google.com/file/d/1tBNExqDco9N-q0N9M9dV4FT7Da8bsqOL/view?usp=sharing  # Holden Monaro HQ GTS Coupe '72-'74 | thread: https://www.beamng.com/threads/holden-monaro-hq-gts-coup%C3%A9-72-74.107327/
+
+# ---- Honda ----
+https://www.beamng.com/threads/honda-city-vii-v1-3.109939/  # Honda City VII  [click: ko-fi]
+https://www.beamng.com/attachments/beat-zip.1291005/  # Honda Beat (PP1) | thread: https://www.beamng.com/threads/honda-beat-pp1-0-2.108602/
+https://www.beamng.com/attachments/meowcivic-zip.1159059/  # 1998-2000 Honda Civic Ferio | thread: https://www.beamng.com/threads/1998-2000-honda-civic-ferio.99902/
+https://www.beamng.com/attachments/raiiiu_hondacivic_betarelease_v15-zip.989272/  # 1999-2000 Honda Civic | thread: https://www.beamng.com/threads/1999-2000-honda-civic.88124/
+https://www.beamng.com/attachments/delsol1-zip.1222337/  # Honda CR-X del Sol SiR | thread: https://www.beamng.com/threads/honda-cr-x-del-sol-sir.104073/#post-1835222
+https://www.beamng.com/threads/honda-pcx-2025.108529/  # Honda PCX 2025  [click: forum page]
+
+# ---- HOONIGAN ----
+https://drive.google.com/file/d/1hRr4x_B80MG4RhWzA-wZwimrFhM6bdpk/view?usp=sharing  # Hoonitruck | thread: https://www.beamng.com/threads/hoonitruck-kb4ever.109059/#post-1916973
+https://www.beamng.com/attachments/rip_kb43ver_hoonicorn_v21-zip.1048227/  # Ford Mustang Hoonicorn RTR | thread: https://www.beamng.com/threads/the-hoonicorn-v2-1-hotfix-rip-kb43ver.91220/
+https://www.beamng.com/attachments/hoonicorn_skins_youneedthisfile-zip.1002692/  # Ford Mustang Hoonicorn RTR | thread: https://www.beamng.com/threads/the-hoonicorn-v2-1-hotfix-rip-kb43ver.91220/
+
+# ---- Hummer ----
+https://drive.google.com/file/d/1rtTIEyXzCpqssyCFziBtJklQ_ceAqMeb/view?usp=sharing  # 2009-09 Hummer H2 SUT | thread: https://www.beamng.com/threads/2008-09-hummer-h2-sut-revamp.93207/
+https://www.beamng.com/attachments/h3-zip.1085437/  # 2006-2010 Hummer H3 | thread: https://www.beamng.com/threads/2006-2010-hummer-h3-revamp.95524/
+
+# ---- Hyundai ----
+https://www.beamng.com/attachments/ask_i20n_v12_covet_config-zip.1343280/  # Hyundai I20N | thread: https://www.beamng.com/threads/hyundai-i20n.111937/#post-1973199
+https://www.beamng.com/threads/hyundai-terracan-2-9crdi.108489/#post-1906807  # Hyundai Terracan 2,9CRDI  [click: forum page]
+https://www.beamng.com/threads/free-hyundai-palisade-lx2.106467/  # Hyundai Palisade (LX2)  [click: forum page]
+https://www.beamng.com/attachments/tucson-zip.1194812/  # 2022 Hyundai Tucson | thread: https://www.beamng.com/threads/2022-hyundai-tucson.102283/
+https://www.beamng.com/attachments/docroswagge_ax1casper_upd6-zip.1023042/  # 2022 Hyundai Casper (AX1) | thread: https://www.beamng.com/threads/2022-hyundai-casper-ax1-2023-5-19-update.90665/
+https://www.beamng.com/attachments/velostern-zip.1090005/  # Hyundai Veloster N | thread: https://www.beamng.com/threads/hyundai-veloster-n.93529/
+
+# ---- Hyster ----
+https://www.beamng.com/attachments/rs46v04-zip.1332231/  # Hyster Reach Stacker (RS46) | thread: https://www.beamng.com/threads/reach-stacker.111266/
+
+# ---- Jeep ----
+https://www.beamng.com/attachments/dk_94_zj-zip.242411/  # 1994 Jeep Grand Cherokee | thread: https://www.beamng.com/threads/1994-jeep-grand-cherokee-remake-0-5.37171/
+
+# ---- KamAZ ----
+https://www.beamng.com/threads/kamaz-5460-v2-0.62326/page-7  # KamAZ 5460  [click: forum page]
+
+# ---- Kia ----
+https://www.beamng.com/attachments/docroswagge_sv1ev3-zip.1214026/  # '24 Kia EV3 (SV1) | thread: https://www.beamng.com/threads/24-kia-ev3-sv1.103444/
+
+# ---- Komatsu ----
+https://drive.google.com/file/d/1xtRZ2m-UN5lXjq7NzBtSk-56RPfO7ZI8/view?usp=drivesdk  # Komatsu D355A | thread: https://www.beamng.com/threads/komatsu-d355a-wip.111945/#post-1973480
+
+# ---- Lada ----
+https://www.beamng.com/attachments/priorabeta-zip.534108/  # Lada Priora (VAZ-2170) | thread: https://www.beamng.com/threads/lada-priora-vaz-2170.61390/
+https://www.beamng.com/threads/lada-vesta-ng.100727/  # Lada Vesta NG  [click: sharemods]
+
+# ---- Lamborghini ----
+https://www.beamng.com/attachments/euanaventrevamp-zip.868678/  # Lamborghini Aventador | thread: https://www.beamng.com/threads/lamborghini-aventador-revamp.83992/
+https://www.beamng.com/attachments/countach_0151-zip.1237103/  # Lamborghini Countach | thread: https://www.beamng.com/threads/lamborghini-countach-0-146-update-revamp.90377/
+https://www.beamng.com/attachments/yb_slambo_rotary-zip.1260604/  # Slamborghini Diablo | thread: https://www.beamng.com/threads/slamborghini-diablo-v1-1.106761/#post-1882917
+https://www.beamng.com/threads/improved-lamborghini-gallardo-v1-28.80412/page-34  # Lamborghini Gallardo  [click: forum page]
+
+# ---- Lancia ----
+https://www.beamng.com/attachments/lancia-delta-integrale-zip.170897/  # Lancia Delta Integrale Evo II | thread: https://www.beamng.com/threads/lancia-delta-integrale-evo-ii.29637/
+https://www.beamng.com/attachments/lanciadeltaintegrale_hotfix-zip.240239/  # Lancia Delta Integrale Evo II | thread: https://www.beamng.com/threads/lancia-delta-integrale-evo-ii.29637/
+https://www.beamng.com/attachments/037_0-3-zip.152196/  # Lancia 037 | thread: https://www.beamng.com/threads/lancia-037-jbeam-wip-textures-need-help-or-project-will-be-deleted.27232/
+
+# ---- Land Rover ----
+https://www.beamng.com/attachments/lrdefender110x-zip.1212032/  # 2020 Land Rover Defender L663 | thread: https://www.beamng.com/threads/2020-land-rover-defender-l663-update-02-03-eivissa-special-edition.83690/page-70
+
+# ---- Lexus ----
+https://www.beamng.com/threads/2017-2025-lexus-lc-free.107886/#post-1899889  # 2017-2025 Lexus LC  [click: gumroad]
+https://www.beamng.com/attachments/lbx_v13-zip.1304266/  # 2023-present LEXUS LBX | thread: https://www.beamng.com/threads/2023-present-lexus-lbx-free.105953/
+
+# ---- Lincoln ----
+https://www.beamng.com/attachments/linc_25642-zip.1180192/  # 1973 lincoln continental Mark iv | thread: https://www.beamng.com/threads/1973-lincoln-continental-%D0%9Cark-iv-four-not-related-to-lincoln-continental-sedan-and-coupe.98929/
+
+# ---- Lotus ----
+https://www.beamng.com/attachments/lotus_elise_mk3_v1_1_2_release-zip.1353572/  # Lotus Elise MK3 | thread: https://www.beamng.com/threads/lotus-elise-mk3.112491/#post-1981049
+https://www.beamng.com/attachments/lot49_release-zip.1349230/  # Lotus Type 49 | thread: https://www.beamng.com/threads/lotus-type-49.110013/
+https://www.beamng.com/attachments/lot72d_release2-zip.1349236/  # Lotus 72D | thread: https://www.beamng.com/threads/lotus-72d.109832/
+
+# ---- Lynk & Co ----
+https://www.beamng.com/attachments/lynkco_z20_by_anwildsti_v1-zip.1327387/  # 2025 Lynk&Co Z20 | thread: https://www.beamng.com/threads/2025-lynk-co-z20.111244/#post-1958305
+https://www.beamng.com/attachments/lynkco_03_joseluisrc_19-zip.1171228/  # Lynk&Co 03 (2018-2023) | thread: https://www.beamng.com/threads/lynk-co-03-2018-2023-hotfix-2.100465/
+
+# ---- MAN ----
+https://www.beamng.com/threads/man-lions-city-bus-a21.112926/#post-1986643  # Man Lion's City bus (A21)  [click: forum page]
+https://www.beamng.com/attachments/man_tgs_refresh_updated-zip.1314009/  # MAN TGS/TGX | thread: https://www.beamng.com/threads/man-tgs-fixed-0-38.108706/#post-1909694
+
+# ---- MAZ ----
+https://www.beamng.com/attachments/maz535_tissma_revamp-zip.1353809/  # MAZ 535D | thread: https://www.beamng.com/threads/maz-535d-ressurected-27-10-2026.112295/
+https://www.beamng.com/attachments/maz-zip.383128/  # Maz Bus 203 | thread: https://www.beamng.com/threads/maz-bus-203-resurrected.52001/
+
+# ---- Mazda ----
+https://drive.google.com/file/d/1hnoKoQiuLMiF8MtzeTvHoS9YSD9JJ0ML/view  # Mazda 787B | thread: https://www.beamng.com/threads/mazda-787b.73982/#post-1231630
+https://www.beamng.com/attachments/j90a-zip.1250705/  # MAZDA 6e | thread: https://www.beamng.com/threads/mazda-6e-free.106062/page-2
+https://www.beamng.com/attachments/mazda_rx-7_updated_pbr-zip.1190118/  # RX-7 | thread: https://www.beamng.com/threads/yannis01186s-rx-7-remastered-by-brightontousignaut-and-szaqunx.101107/
+https://www.beamng.com/attachments/uv_layout-zip.1210713/  # RX-7 | thread: https://www.beamng.com/threads/yannis01186s-rx-7-remastered-by-brightontousignaut-and-szaqunx.101107/
+https://www.beamng.com/attachments/mazda626-zip.1334526/  # Mazda 626 | thread: https://www.beamng.com/threads/mazda-626-fixed.111583/#post-1965105
+https://www.beamng.com/attachments/textures-zip.1334527/  # Mazda 626 | thread: https://www.beamng.com/threads/mazda-626-fixed.111583/#post-1965105
+https://drive.google.com/file/d/1qzJnJJ4KlSQpP_6k5o6quj_FgjTet1M5/view?pli=1  # Miata | thread: https://www.beamng.com/threads/refreshed-miata-2023-update.54925/page-46
+
+# ---- McLaren ----
+https://www.beamng.com/attachments/mclarenmp45-zip.992791/  # McLaren mp4/6 | thread: https://www.beamng.com/threads/mclaren-mp4-6-remaster-soon.90357/
+
+# ---- Mercedes ----
+https://www.beamng.com/attachments/clk55-zip.1356912/  # Mercedes-Benz CLK55 AMG | thread: https://www.beamng.com/threads/mercedes-benz-clk55-amg-hotfix.112884/#post-1985849
+https://www.beamng.com/attachments/w115_v15-zip.1355475/  # Mercedes-Benz W114/115 | thread: https://www.beamng.com/threads/mercedes-benz-w114-w115-%E2%80%9Cstroke-eight%E2%80%9D-sedan-coup%C3%A9-limousine.112634/#post-1983998
+https://www.beamng.com/attachments/mb_w164_kenemation_1pxl_38-zip.1355909/  # 2005-2011 Mercedes-Benz ML W164 | thread: https://www.beamng.com/threads/2005-2011-mercedes-benz-ml-w164.111884/#post-1972285
+https://drive.google.com/file/d/1LOIZwkPPmQA39x1Ltk1pkyT0hnmZmp8b/view?usp=sharing  # W124 1980-1990s Pack | thread: https://www.beamng.com/threads/w124-1980-1990s-pack.107669/
+https://www.beamng.com/attachments/mercedesamgone_v10_release_phaien-zip.1192751/  # Mercedes AMG Project ONE | thread: https://www.beamng.com/threads/free-mercedes-amg-project-one-v1-0-release.102085/
+https://www.beamng.com/threads/mercedes-amg-sl63-2021-2024.99393/  # Mercedes AMG SL63 (2021-2024)  [click: ko-fi]
+https://www.beamng.com/threads/2011-2014-mercedes-benz-b-class-update-17-07-24.99429/  # 2011-2014 Mercedes-Benz B-Class  [click: ko-fi]
+https://www.beamng.com/attachments/mercedes_benz_300_sel1-copy-zip.1070470/  # Mercedes-Benz W109 | thread: https://www.beamng.com/threads/no-longer-working-on-it-mercedes-benz-w109-rework.94490/
+https://www.beamng.com/attachments/slrv11-zip.1199443/  # Mercedes SLR McLaren | thread: https://www.beamng.com/threads/mercedes-slr-mclaren.101050/
+https://www.beamng.com/attachments/gabry_sl65_amg-zip.1325865/  # Mercedes-Benz SL65 AMG Black Series | thread: https://www.beamng.com/threads/mercedes-benz-sl65-amg-black-series.104388/#post-1841868
+
+# ---- MG ----
+https://www.beamng.com/threads/2021-2023-mg-zs-astor-update-16-05-23.89490/  # 2011-2023 MG ZS/Astor  [click: ko-fi]
+
+# ---- Mitsubishi ----
+https://www.beamng.com/attachments/mitsubishi-galant-zip.146095/  # Mitsubishi Galant | thread: https://www.beamng.com/threads/mitsubishi-galant.26993/
+https://www.beamng.com/attachments/evoix-zip.277438/  # 2006 Mitsubishi EVO 9 | thread: https://www.beamng.com/threads/2006-mitsubishi-evo-9-updated-5-25.33698/
+https://www.beamng.com/threads/mitsubishi-evolution-vi-gsr.104431/#post-1843425  # Mitsubishi Evolution VI GSR  [click: ko-fi]
+https://www.beamng.com/threads/mitsubishi-evo-ix-fix-on-page-20.73123/page-20  # Mitsubishi Evo IX  [click: forum page]
+
+# ---- Napier ----
+https://www.beamng.com/attachments/napier_railton-zip.1163346/  # Napier Railton 1933 | thread: https://www.beamng.com/threads/napier-railton-1933.99502/
+
+# ---- NASCAR ----
+https://www.beamng.com/attachments/2026_craftsmen_truck-zip.1354583/  # 2026 NASCAR Craftsmantruck | thread: https://www.beamng.com/threads/2026-nascar-craftsman-truck.112610/#post-1983553
+https://www.beamng.com/attachments/bbrtemplates-zip.1354631/  # 2026 NASCAR Craftsmantruck | thread: https://www.beamng.com/threads/2026-nascar-craftsman-truck.112610/#post-1983553
+https://www.beamng.com/threads/nascar-generation-5-cot-solarpower07-nascar-addon.97721/  # NASCAR Generation 5  [click: forum page]
+https://www.beamng.com/attachments/nascar_irl_schemes_solarpower07-zip.886117/  # Gen 6 NASCAR Stock Car | thread: https://www.beamng.com/threads/bsc-gen-6-nascar-stock-car.79631/
+https://www.beamng.com/attachments/nascar_solarpower07-zip.1159925/  # Gen 6 NASCAR Stock Car | thread: https://www.beamng.com/threads/bsc-gen-6-nascar-stock-car.79631/
+https://www.beamng.com/attachments/bsc_cupgen7_schemes_addon-zip.1159918/  # Gen 7 NASCAR Stock Car | thread: https://www.beamng.com/threads/bsc-gen-7-nascar-stock-car.97776/
+
+# ---- Nissan ----
+https://www.beamng.com/attachments/estr34-zip.1341503/  # Nissan Skyline BNR34 | thread: https://www.beamng.com/threads/nissan-skyline-bnr34.109746/
+https://www.beamng.com/threads/2013-2019-nissan-qashqai-j11.106893/  # 2013-2019 Nissan Qashqai (J11)  [click: patreon]
+https://www.beamng.com/threads/1990-nissan-patrol-swb.104134/  # 1990 Nissan Patrol SWB  [click: patreon]
+https://www.beamng.com/attachments/patroljp-zip.1216651/  # 1985 Nissan Patrol/Safari 160 SWB | thread: https://www.beamng.com/threads/1985-nissan-patrol-160-swb-update-04-08-big-update.99650/
+https://www.beamng.com/attachments/nissanpatroly60omashidakn0z12-zip.962876/  # Nissan Patrol Y60 Series | thread: https://www.beamng.com/threads/nissan-patrol-y60-series.89043/
+https://www.beamng.com/threads/65-68-nissan-silvia-csp311-download-on-page-10.91088/page-10  # '65-'68 Nissan Silvia CSP311  [click: forum page]
+https://www.beamng.com/attachments/nissan_silvia_s15-zip.1158068/  # Nissan Silvia S15 | thread: https://www.beamng.com/threads/nissan-silvia-s15-remaster-16-08-2024-update.99143/
+https://www.beamng.com/attachments/tokyodriftsilvia___candy-zip.1050538/  # Tokyo Drift Nissan Silvia | thread: https://www.beamng.com/threads/tokyo-drift-nissan-silvia.93609/
+https://www.beamng.com/attachments/terrano_1091-zip.1011421/  # Nissan Terrano WD21 (1992-2006) | thread: https://www.beamng.com/threads/nissan-terrano-wd21-1992-2006.81693/
+https://www.beamng.com/attachments/nissan-370z_abfixv2-zip.1056222/  # Nissan 370z | thread: https://www.beamng.com/threads/nissan-370z-hotfix.80709/page-9#post-1739913
+https://www.beamng.com/threads/r35-hotfix.82191/page-14#post-1596261  # R35  [click: forum page]
+
+# ---- Oldsmobile, as well as Chevrolet ----
+https://www.beamng.com/attachments/oldsfullsize_demo-zip.1281725/  # Oldsfullsize | thread: https://www.beamng.com/threads/oldsfullsize-refresh-demo-1980-1985-oldsmobile-delta-88-1980-1990-oldsmobile-custom-cruiser.104685/#post-1849442
+https://www.beamng.com/attachments/delta88-zip.1277127/  # Oldsmobile Delta 88 1973 | thread: https://www.beamng.com/threads/oldsmobile-delta-88-1973.106414/
+
+# ---- Pagani ----
+https://www.beamng.com/attachments/pagani_huayra_rework-zip.1046502/  # Pagani Huayra | thread: https://www.beamng.com/threads/improved-pagani-huayra-v1-5.82359/page-16
+
+# ---- Peterbilt ----
+https://www.beamng.com/attachments/duel-truck-v3-zip.1116734/  # Peterbilt 281 | thread: https://www.beamng.com/threads/duel-truck.96665/
+
+# ---- Peugeot ----
+https://www.beamng.com/threads/peugeot-405-by-mgamer.111719/#post-1968103  # Peugeot 405  [click: gdrive folder]
+https://www.beamng.com/attachments/peugeot205jp-zip.1336766/  # 1988-1994 Peugeot 205 3-Door | thread: https://www.beamng.com/threads/1988-1994-peugeot-205-3-door-3-5-lacoste-0-34-smooth-lights.88848/
+https://www.beamng.com/attachments/skin_sample_peugeot205-zip.558191/  # Peugeot 205 GTi | thread: https://www.beamng.com/threads/peugeot-205-gti-update-14-06-2019.7026/
+https://www.beamng.com/attachments/peugeot_205_gti_beta_061-zip.560948/  # Peugeot 205 GTi | thread: https://www.beamng.com/threads/peugeot-205-gti-update-14-06-2019.7026/
+https://www.beamng.com/threads/peugeot-quasar-1984.105077/#post-1855859  # Peugeot Quasar 1984  [click: ko-fi]
+
+# ---- Plymouth ----
+https://www.beamng.com/attachments/mk1982_belvedere_serirs_v1-zip.1179732/  # 1970 Plymouth Belvedere Series 2-Door | thread: https://www.beamng.com/threads/1970-plymouth-belvedere-series-2-door.100396/
+https://www.beamng.com/attachments/fury-58-032-zip.1163890/  # Plymouth Fury 1958 | thread: https://www.beamng.com/threads/plymouth-fury-1958-christine.97517/
+https://www.beamng.com/attachments/duelplymouthvaliant-zip.1159619/  # Plymouth Valiant | thread: https://www.beamng.com/threads/duel-plymouth-valiant.96692/
+https://www.beamng.com/attachments/barracudatwiglesworth-zip.991529/  # 1969 Plymouth Barracuda | thread: https://www.beamng.com/threads/1969-plymouth-barracuda.77270/
+https://www.beamng.com/attachments/furyv0811-zip.976416/  # 1969 Plymouth Fury III | thread: https://www.beamng.com/threads/1969-plymouth-fury-iii-update-v0-8-1.9845/page-9
+
+# ---- Pontiac ----
+https://www.beamng.com/attachments/mk1982_catalina_v10-zip.1177864/  # 1965 Pontiac Catalina 2+2 | thread: https://www.beamng.com/threads/1965-pontiac-catalina-2-2.101229/
+https://www.beamng.com/attachments/gto1970-zip.1195940/  # 1970 Pontiac GTO | thread: https://www.beamng.com/threads/1970-pontiac-gto-not-a-69-update-fixed-1-4-2025.102060/
+
+# ---- Porsche ----
+https://www.beamng.com/attachments/porsche908s_beta_release-zip.1302056/  # Porsche 908/3 Spyder | thread: https://www.beamng.com/threads/70s-porsche-908-3-spyder.109709/
+https://www.beamng.com/threads/beta-out-now-porsche-911-992-2-exclusive-versions.105848/  # Porsche 911 992.2  [click: ko-fi]
+https://www.beamng.com/attachments/snow-island-ver-10-zip.1142648/  # Porsche 911 GT2 | thread: https://www.beamng.com/threads/old-lost-beamng-mods.97125/page-6#post-1746046
+https://www.beamng.com/attachments/east_coast_usa_winterv2-zip.1142649/  # Porsche 911 GT2 | thread: https://www.beamng.com/threads/old-lost-beamng-mods.97125/page-6#post-1746046
+https://www.beamng.com/attachments/1387703080_pik-map-zip.1142946/  # Porsche 911 GT2 | thread: https://www.beamng.com/threads/old-lost-beamng-mods.97125/page-6#post-1746046
+https://www.beamng.com/threads/porsche-944-rework-ish.111967/#post-1973699  # Porsche 944  [click: gumroad]
+
+# ---- Renault ----
+https://www.beamng.com/attachments/avantime_v6_hf1-zip.1352090/  # Renault Avantime | thread: https://www.beamng.com/threads/free-renault-avantime.107727/
+https://www.beamng.com/attachments/cliov6_hw23-zip.1175353/  # Renault Clio V6 | thread: https://www.beamng.com/threads/renault-clio-v6.101030/
+https://www.beamng.com/attachments/scenicjp-zip.996420/  # 1996-1999 Renault Megane Scenic | thread: https://www.beamng.com/threads/1996-1999-renault-m%C3%A9gane-sc%C3%A9nic-unfinished.90896/
+https://www.beamng.com/threads/old-rally-car-mods-improved-modpack.112335/  # Renault 5 Turbo  [click: forum page]
+
+# ---- Skoda ----
+https://www.beamng.com/threads/skoda-1203.71943/  # Skoda 1203  [click: gdrive folder]
+https://www.beamng.com/attachments/fabia_schmitti_final-zip.1078716/  # Skoda Fabia/ Roomster (2006-2014) | thread: https://www.beamng.com/threads/skoda-fabia-ii-2006-2009-final-version.93326/
+https://www.beamng.com/attachments/skodafabia2rework-zip.1209675/  # Skoda Fabia/ Roomster (2006-2014) | thread: https://www.beamng.com/threads/skoda-fabia-ii-2006-2009-final-version.93326/
+https://www.beamng.com/threads/skoda-octavia-1u-update-25-12-2023.70958/  # SKODA Octavia [1U]  [click: ko-fi]
+https://www.beamng.com/attachments/skoda742-7432024wipstef_pedro-zip.1112719/  # Skoda 742 Series | thread: https://www.beamng.com/threads/%C5%A0koda-742-series.51204/page-56#post-1694091
+
+# ---- Stelato ----
+https://www.beamng.com/threads/free-stelato-s9.106085/page-3  # STELATO S9  [click: forum page]
+
+# ---- Subaru, as well as Toyota and Scion ----
+https://www.beamng.com/attachments/hachiimpreza2-zip.1315509/  # 1992-2001 Subaru Impreza | thread: https://www.beamng.com/threads/beta-out-1992-2001-subaru-impreza-revamp-ception-0-1-4.105457/
+https://www.beamng.com/attachments/subaruimprezawrxsti-zip.869830/  # 2004-2006 Subaru Impreza WRX | thread: https://www.beamng.com/threads/2004-2006-subaru-impreza-wrx.84042/
+https://www.beamng.com/attachments/svx-zip.959016/  # 1991-1997 Subaru Alcyone SVX | thread: https://www.beamng.com/threads/1991-1997-subaru-alcyone-svx.62656/page-16#post-1514030
+https://www.beamng.com/attachments/brz_dae_fix_dev-zip.1156070/  # Subaru BRZ / Toyota GT86 / Scion FRS | thread: https://www.beamng.com/threads/subaru-brz-toyota-gt86-scion-frs-hotfix.66176/page-27
+
+# ---- Suzuki, as well as Toyota ----
+https://www.beamng.com/attachments/ananda_andika_suzuki_carry-zip.1274324/  # Suzuki Carry DC/DN61T | thread: https://www.beamng.com/threads/free-suzuki-carry-dc-dn61t.107648/
+https://www.beamng.com/attachments/beef_edited_poppukorn_suzuki_fronx_v104-zip.1277652/  # Suzuki Fronx/Toyota Urban Cruiser Taisor/Toyota Starlet Cross | thread: https://www.beamng.com/threads/free-suzuki-fronx-toyota-urban-cruiser-taisor-toyota-starlet-cross.106627/
+https://www.beamng.com/attachments/suzuki-gsx-r750-zip.948314/  # GSX-R750 | thread: https://www.beamng.com/threads/gsx-r750.88158/
+
+# ---- Toyota, as well as Lexus, Daihatsu, Subaru, Suzuki and Perodua ----
+https://www.beamng.com/attachments/toyota_celica_gt_liftback_1977-zip.1344787/  # Toyota Celica GT Liftback (1977, US) | thread: https://www.beamng.com/threads/toyota-celica-gt-liftback-1977-us.112036/
+https://www.beamng.com/attachments/highlander_v3-zip.1357347/  # TOYOTA Highlander | thread: https://www.beamng.com/threads/free-toyota-highlander.109856/
+https://www.beamng.com/attachments/gabry_celica_gt4_group_a-zip.1330087/  # Toyota Celica GT-4 (ST205) Group A | thread: https://www.beamng.com/threads/toyota-celica-gt-4-st205-group-a.109799/
+https://www.beamng.com/attachments/bz4x_beta_v3-zip.1301301/  # TOYOTA bZ4X/LEXUS RZ/Subaru Solterra | thread: https://www.beamng.com/threads/free-toyota-bz4x-lexus-rz-subaru-solterra.108961/
+https://www.beamng.com/attachments/ebella_v12-zip.1298416/  # TOYOTA Urban Cruiser Ebella/SUZUKI e-Vitara | thread: https://www.beamng.com/threads/free-toyota-urban-cruiser-ebella-suzuki-e-vitara.106785/
+https://www.beamng.com/attachments/bz5_v1-zip.1289247/  # TOYOTA bZ5 | thread: https://www.beamng.com/threads/free-toyota-bz5.107171/
+https://www.beamng.com/attachments/beef_tnga_innova-zip.1280357/  # Toyota Innova/Zenix/Hycross | Suzuki Invicto (TNGA-C AG10 Platform) | thread: https://www.beamng.com/threads/free-tnga-c-ag10-toyota-innova-zenix-hycross-suzuki-invicto.108182/#post-1905030
+https://www.beamng.com/attachments/t4runnertrdpro-zip.1197568/  # 2019 Toyota 4Runner 5th Gen | thread: https://www.beamng.com/threads/2019-toyota-4runner-5th-gen-update-30-12-hotfix.86301/
+https://drive.google.com/file/d/1V7nLRGpJkIzi_0tLXqaHCCIo2dUvHW4c/view?usp=sharing  # 2017 - 2023 Toyota Calya/Daihatsu Sigra | thread: https://www.beamng.com/threads/2017-2023-toyota-calya-daihatsu-sigra.98026/
+https://www.beamng.com/attachments/raiiiu_camryrevamp_v36-zip.888769/  # 2007-2011 Toyota Camry | thread: https://www.beamng.com/threads/2007-2011-toyota-camry-revamp.82750/
+https://www.beamng.com/attachments/corolla_spiicy-zip.901990/  # Toyota Corolla (7th gen) | thread: https://www.beamng.com/threads/toyota-corolla-7th-gen.85718/
+https://www.beamng.com/attachments/stiv_crown-zip.956142/  # 2012-2018 Toyota Crown Athlete | thread: https://www.beamng.com/threads/2012-2018-toyota-crown-athlete.88685/
+https://drive.google.com/file/d/1J_UWv2YYjB0OqcH_eBk9JzkSWHC6czu0/view  # Toyota/Daihatsu/Subaru/Perodua - Raize/Rocky/Rex/Ativa (DNGA-A Platform) | thread: https://www.beamng.com/threads/toyota-daihatsu-subaru-perodua-raize-rocky-rex-ativa-dnga-a-platform.102396/
+https://www.beamng.com/threads/toyota-innova-reborn-crysta-kijang.97068/  # Toyota Innova Reborn (Crysta/Kijang)  [click: discord]
+https://www.beamng.com/attachments/docroswagge_exy10sera-zip.1214565/  # '90~'96 Toyota Sera (EXY-10) | thread: https://www.beamng.com/threads/90-96-toyota-sera-exy-10-2024-12-14-update.99721/
+https://www.beamng.com/attachments/v_1_1_tgr2020_remods-zip.1266269/  # Toyota Supra A90 MKV | thread: https://www.beamng.com/threads/toyota-supra-a90-mkv-re-release.100370/page-10
+https://www.beamng.com/attachments/estjza80-zip.1131001/  # Toyota Supra JZA80 | thread: https://www.beamng.com/threads/toyota-supra-jza80.95061/
+https://www.beamng.com/threads/2014-2020-toyota-tundra.86305/  # 2014 - 2020 Toyota Tundra  [click: gumroad]
+https://www.beamng.com/attachments/tcmaofficialv1-zip.940325/  # Toyota Tacoma 2022 | thread: https://www.beamng.com/threads/toyota-tacoma-2022.86019/
+https://www.beamng.com/attachments/toyotalandcruiserj80omashida11-zip.995301/  # Toyota Land Cruiser J80 | thread: https://www.beamng.com/threads/toyota-land-cruiser-j80.90696/
+https://www.beamng.com/attachments/celicafixed-zip.1224438/  # Toyota Celica ST 205 | thread: https://www.beamng.com/threads/fixed-toyota-celica.104228/
+https://www.beamng.com/threads/1969-toyota-corolla-sprinter-update-0-9-1.8627/page-16  # 1969 Toyota Corolla Sprinter  [click: forum page]
+https://www.mediafire.com/file/enb97gnepkrgyag/toyotaAE86.zip/file  # Toyota AE86 Trueno/Levin (Aug 2024 hotfix, the one the curated list recommends) | thread: https://www.beamng.com/threads/toyota-ae86-trueno-levin.52119/page-179
+# ALT AE86 (Mar 2026 community build, live rear axle; same file name, so pick ONE): https://drive.google.com/file/d/18vVXssqX4WiU8oYS9mVqxQL-1TQZeVLX/view  # thread: https://www.beamng.com/threads/toyota-ae86-trueno-levin.52119/page-194
+
+# ---- Volkswagen ----
+https://www.beamng.com/attachments/2021-2024volkswagenid3v1_5-zip.1357585/  # Volkswagen ID.3 2021 - 2024 | thread: https://www.beamng.com/threads/volkswagen-id-3-2021-2024.112653/#post-1984601
+https://www.beamng.com/threads/volkswagen-phaeton-%E2%80%94-revamp.112558/#post-1982624  # VOLKSWAGEN PHAETON  [click: forum page]
+https://drive.google.com/file/d/14VemX7VWsaCD1jz8pOXN9ONxcrjppcRh/view?usp=sharing  # Volkswagen Golf MK1 | thread: https://www.beamng.com/threads/volkswagen-golf-mk1.109650/
+https://www.beamng.com/attachments/idera9x_v12-zip.1298406/  # Volkswagen ID.ERA 9X | thread: https://www.beamng.com/threads/volkswagen-id-era-9x.109364/
+https://www.beamng.com/attachments/santana-zip.1293064/  # Volkswagen Santana | thread: https://www.beamng.com/threads/volkswagen-santana.109190/#post-1919361
+https://www.beamng.com/threads/volkswagen-t-cross-c1-update-16-04-2023.90554/  # Volkswagen T-Cross [C1]  [click: ko-fi]
+https://www.beamng.com/attachments/87golf-zip.44382/  # '87 VW Golf Mk2 GTI | thread: https://www.beamng.com/threads/87-vw-golf-mk2-gti-update-10-17.4922/
+https://www.beamng.com/attachments/sciroccoremaster-zip.1237855/  # 1981-1992 Volkswagen Scirocco | thread: https://www.beamng.com/threads/1981-1992-volkswagen-scirocco-remaster-update-19-06-2025.99527/
+https://www.beamng.com/attachments/polo_wrc_refreshd-zip.1233225/  # Volkswagen Polo R WRC | thread: https://www.beamng.com/threads/volkswagen-polo-r-wrc-refreshed.104866/#post-1852499
+https://www.beamng.com/threads/1989-volkswagen-fox-north-american-vw-gol.38182/page-12  # 1989 Volkswagen Fox (VW Gol)  [click: forum page]
+https://www.beamng.com/attachments/bug-tools-zip.1191723/  # 1963 VOLKSWAGEN BUG | thread: https://www.beamng.com/threads/1963-volkswagen-bug-feat-herbie-the-love-bug-dynamic-horsepowers.52497/page-100#post-1660111
+
+# ---- Volvo ----
+https://www.beamng.com/attachments/v140sv2-zip.1020775/  # Volvo 140-160 Series | thread: https://www.beamng.com/threads/volvo-140-160-series-official-release.92151/
+https://www.beamng.com/attachments/volvo240_beta-zip.1086523/  # Volvo 240 | thread: https://www.beamng.com/threads/volvo-240.63254/
+https://www.beamng.com/attachments/volvo_242_le_v2-zip.276281/  # Volvo 242 LE | thread: https://www.beamng.com/threads/volvo-242-le.35188/
+https://www.beamng.com/threads/volvo-p80-platform.98207/  # Volvo P80 Platform  [click: ko-fi]
+https://drive.google.com/file/d/1PkGm6OF6qvN5XsRra7Y9rLqgYXNyWI9b/view?usp=sharing  # 2020 Volvo XC90 | thread: https://www.beamng.com/threads/2020-volvo-xc90.95511/
+https://drive.google.com/file/d/1jFduKP24xYLfYfVLa64lUt8o1NcJQiXg/view?usp=sharing  # Volvo V60 (III) | thread: https://www.beamng.com/threads/volvo-v60-ii-v3-0.104583/#post-1847451
+https://www.beamng.com/attachments/s60spiicy-zip.1323808/  # 2010-'18 Volvo S60 (P3) | thread: https://www.beamng.com/threads/2010-18-volvo-s60-p3.87617/page-30
+
+# ---- Western Star ----
+https://www.beamng.com/threads/western-star-57x-hot-fix-actualization.101763/  # Western Star 57x  [click: ko-fi]
+
+# ---- Wuling ----
+https://www.beamng.com/attachments/miniev2ali-evo333v01-zip.1191278/  # Wuling MINIEV | thread: https://www.beamng.com/threads/wuling-miniev-microcar-free.102067/
+
+# ---- Yamaha ----
+https://www.beamng.com/attachments/yzfr15_earlybeta-zip.1296589/  # 2021-24 Yamaha YZF-R15 Gen 4 | thread: https://www.beamng.com/threads/2021-24-yamaha-yzf-r15-gen-4-155cc-1-cylinder.105082/
+
+# ---- Traffic packs and others ----
+https://www.beamng.com/threads/agents-simplified-realistic-traffic-mod-eu-jp-released.102034/  # Agent's Simplified Realistic Traffic Mod (EU + JP released)  [click: main traffic pack isn't attached to the post - get it from the thread]
+https://www.beamng.com/attachments/fhtrafficpack-zip.1323112/  # Forza Horizon Traffic Vehicles Pack | thread: https://www.beamng.com/threads/forza-horizon-traffic-vehicles-pack.110054/
+https://www.beamng.com/attachments/nfstrafficpack-zip.1278821/  # Need for Speed Traffic Vehicles Pack | thread: https://www.beamng.com/threads/1-5-update-need-for-speed-traffic-vehicles-pack.106258/
