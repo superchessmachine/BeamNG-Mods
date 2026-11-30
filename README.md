@@ -43,3 +43,13 @@ GOOD TO KNOW
   Remove the # if you want them anyway.
 - Real-car forum mods are fan-made. Quality varies, and some are ports from other games.
 ```
+
+## If Windows blocks it
+
+The script is not code-signed, so Windows may be cautious the first time:
+
+- **"Windows protected your PC" (blue box):** click **More info**, then **Run anyway**.
+- **To skip that prompt entirely:** before unzipping, right-click the downloaded zip, choose **Properties**, tick **Unblock**, click **OK**, then unzip.
+- **Don't run it from inside the zip.** Unzip the whole folder first; the .bat tells you if you forgot.
+- PowerShell's script policy is bypassed for this one script only (no system settings are changed).
+- It only uses `curl.exe`, which is built into Windows 10 (1803+) and 11, and it only writes to this folder and your BeamNG mods folder.

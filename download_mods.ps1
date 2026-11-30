@@ -3,6 +3,10 @@
 # One mod per line: URL  # name | thread: <page>. Put # in front of a line (or delete it) to skip that mod.
 # Re-running is safe: finished URLs are remembered in downloaded.log. Delete that file to start over.
 $ErrorActionPreference = 'Continue'
+if (-not (Get-Command curl.exe -ErrorAction SilentlyContinue)) {
+  Write-Host 'curl.exe is missing. It ships with Windows 10 (version 1803 or newer) and Windows 11 - run Windows Update first.' -ForegroundColor Red
+  Read-Host 'Press Enter to close'; exit 1
+}
 $here  = $PSScriptRoot
 $mods  = Join-Path $env:LOCALAPPDATA 'BeamNG\BeamNG.drive\current\mods'
 if (-not (Test-Path (Split-Path $mods))) {
